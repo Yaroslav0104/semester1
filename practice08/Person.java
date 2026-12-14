@@ -1,5 +1,20 @@
 package semester1.practice08;
 
 public class Person {
-    
+    private String fullName;
+    private int birthYear;
+
+    public Person(String fullName, int birthYear) {
+        this.fullName = fullName;
+        this.birthYear = birthYear;
+    }
+
+    public int getAge(int currentYear) {
+        return currentYear - birthYear;
+    }
+
+    @Override
+    public String toString() {
+        return "Person{fullName='" + fullName + "', birthYear=" + birthYear + "}";
+    }
 }
